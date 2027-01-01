@@ -1,0 +1,36 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+local.properties
+secrets/
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+# Android / IDE / build
+.gradle/
+**/build/
+.idea/
+.vscode/
+*.apk
+*.aab
+# Embedded builds
+.pio/
+# Model weights and captured data
+*.gguf
+*.safetensors
+*.pt
+*.pth
+*.onnx
+recordings/
+user-data/
+# OS files
+.DS_Store
+Thumbs.db
